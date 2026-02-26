@@ -1,0 +1,21 @@
+#menu {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+}
+#menu.show{
+   display: flex;
+   flex-direction: column;
+}
+#burg.open .bi-list {
+  display: none;
+}
+
+#burg.open .bi-x {
+  display: block;
+}
+
+#burg .bi-x {
+  display: none;
+}
